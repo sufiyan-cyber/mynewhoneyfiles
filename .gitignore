@@ -1,0 +1,54 @@
+# Hide the Node backend entirely
+backend/
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Env & secrets
+*.env
+*.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+serviceAccount*.json
+
+# Node (anywhere)
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.next/
+**/out/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Prisma & local DBs
+**/prisma/*.db
+**/prisma/*.sqlite*
+**/*.db
+**/*.sqlite*
+**/*-journal
+
+# App data
+**/uploads/
+**/storage/
+**/data/
+**/logs/
+*.log
+
+# Python (anywhere)
+**/__pycache__/
+*.py[cod]
+.eggs/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+.python-version

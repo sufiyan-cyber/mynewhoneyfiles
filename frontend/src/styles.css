@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-trust-50 text-slate-800;
+  font-feature-settings: "ss01" on, "ss02" on;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
